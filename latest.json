@@ -1,7 +1,7 @@
 {
   "version": "2.2.3",
-  "url": "https://github.com/LEVIxAOTT/nexus-updates/releases/download/2.2.3/NEXUS-AI-Setup-2.2.3.exe",
-  "sha256": "a874f1545b4b350c90b50c9c210c6a51b99f26a6ce07a39b451a7b168323b520",
+  "url": "https://github.com/LEVIxAOTT/nexus-updates/releases/download/v2.2.3/NEXUS-AI-Setup-2.2.3.exe",
+  "sha256": "1389b6bb711ca62b6b78ab49a019003cd4e5642b0fa99709f184b864e4433687"
   "notes": "Security and stability improvements, more reliable workspace and chat handling, improved AI tool-call reliability, and a fix for update downloads.",
   "publishedAt": "2026-11-26"
 }
